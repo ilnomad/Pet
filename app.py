@@ -1,29 +1,16 @@
-class itadoriyuji:
-    def blackflash(ceoutput):
-        ceoutput=1.2*ceoutput
-        print(ceoutput)
-    def __init__(self, name, money, inventory, techniques):
-        self.name=name
-        self.money=money
-        self.inventory=inventory
-        self.techniquelist=techniques
-    def buy(self, item):
-        self.inventory.append(item)
-        print(self.inventory)
-    def imbue(self, techniques):
-        self.techniquelist.append(techniques)
-class incarnatedsorcerers:
-    def __init__(self,name,dismay,sadness):
+
+class pet:
+    def __init__(self,name,happinessamount,happinessgain):
         self.__name__=name
-        self.__dismay__=dismay
-        self.__sadness__=sadness
-    def abandon(self,milesfromhome):
-        dismay=milesfromhome*2
-        print(f"New dismay: {dismay}")
-    def sadness(self,dismay,sadness):
-        sadness+=dismay
-        print(f"Total sadness: {sadness}")
+        self.__happinessamount__=happinessamount
+        self.__happinessgain__=happinessgain
+    def play(self,happinessgain):
+        happinessamount=happinessgain*2
+        print(f"New happiness: {happinessamount}")
+    def happiness(self,happinessgain,happinessamount):
+        happinessgain+=happinessamount
+        print(f"Total happiness: {happinessamount}")
     
-sukuna=incarnatedsorcerers("sukuna",100,300)
-sukuna.abandon(100)
-sukuna.sadness(200,200)
+a=pet("a",100,300)
+a.play(100)
+a.happiness(200,200)
